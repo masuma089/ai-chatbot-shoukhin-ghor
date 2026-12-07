@@ -1,0 +1,628 @@
+/* ==========================================================
+   SHOUKHIN GHOR - MINIMAL STYLE
+   prai shada background, kalo lekha, halka blush ar taupe
+   font: Lexend Exa (heading, patla ar chowra) + Jost (body)
+   kono gol kona nai, kono chaya (shadow) nai
+   ========================================================== */
+
+:root {
+	--sg-ink: #1A1A1A;
+	--sg-text: #55504C;
+	--sg-muted: #8C8580;
+	--sg-bg: #FAFAF8;
+	--sg-blush: #F1E6DF;
+	--sg-taupe: #A89D95;
+	--sg-line: #E6E1DC;
+}
+
+/* shob kichu charkona */
+*,
+*::before,
+*::after {
+	border-radius: 0 !important;
+}
+
+body {
+	background: var(--sg-bg);
+	color: var(--sg-text);
+	font-family: 'Jost', sans-serif;
+	font-weight: 300;
+}
+
+/* ---------- typography ---------- */
+h1, h2, h3, h4, h5, h6,
+.elementor-heading-title,
+.elementor-icon-box-title,
+.hfe-infocard-title,
+.product_title,
+.woocommerce-loop-product__title,
+.woocommerce ul.products li.product .woocommerce-loop-product__title {
+	font-family: 'Lexend Exa', sans-serif !important;
+	font-weight: 300 !important;
+	letter-spacing: -0.5px;
+	color: var(--sg-ink);
+}
+
+p, li, a, input, select, textarea, button,
+.elementor-widget-text-editor,
+.elementor-icon-box-description,
+.elementor-testimonial-content,
+.elementor-testimonial-name,
+.elementor-testimonial-job {
+	font-family: 'Jost', sans-serif;
+}
+
+strong, b {
+	font-weight: 500;
+}
+
+/* hero heading: boro ar patla */
+.elementor-element-9b61427 .elementor-heading-title {
+	font-size: 54px !important;
+	line-height: 1.15 !important;
+	font-weight: 200 !important;
+	letter-spacing: -1.5px;
+	color: var(--sg-ink) !important;
+}
+
+.elementor-element-5c668a9,
+.elementor-element-5c668a9 p {
+	color: var(--sg-text) !important;
+	font-size: 16px;
+}
+
+/* section er shironam: chhoto, uppercase, faka faka okkhor */
+.elementor-element-6920ac8 .elementor-heading-title,
+.elementor-element-1cc2e5b .elementor-heading-title {
+	font-size: 20px !important;
+	font-weight: 400 !important;
+	text-transform: uppercase;
+	letter-spacing: 4px;
+}
+
+.elementor-element-10c9e37 .elementor-heading-title {
+	font-size: 34px !important;
+	font-weight: 200 !important;
+	letter-spacing: -1px;
+}
+
+/* ---------- button: patla kalo outline ---------- */
+.elementor-button,
+.ast-button,
+.button,
+button.button,
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.wp-block-button__link,
+#place_order,
+.single_add_to_cart_button,
+.srfm-button {
+	background: transparent !important;
+	color: var(--sg-ink) !important;
+	border: 1px solid var(--sg-ink) !important;
+	font-family: 'Jost', sans-serif !important;
+	font-size: 12px !important;
+	font-weight: 500 !important;
+	letter-spacing: 1.5px;
+	text-transform: uppercase;
+	padding: 12px 26px !important;
+	box-shadow: none !important;
+	white-space: nowrap;
+	transition: background 0.2s, color 0.2s;
+}
+
+.elementor-button .elementor-button-text {
+	white-space: nowrap;
+}
+
+.elementor-button:hover,
+.ast-button:hover,
+.button:hover,
+.woocommerce a.button:hover,
+.woocommerce button.button:hover,
+#place_order:hover,
+.single_add_to_cart_button:hover,
+.srfm-button:hover {
+	background: var(--sg-ink) !important;
+	color: #fff !important;
+}
+
+/* dami button (add to cart, checkout) kalo bhora */
+.single_add_to_cart_button,
+#place_order,
+.checkout-button {
+	background: var(--sg-ink) !important;
+	color: #fff !important;
+}
+
+.single_add_to_cart_button:hover,
+#place_order:hover,
+.checkout-button:hover {
+	background: #000 !important;
+}
+
+/* ---------- form ---------- */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="password"],
+input[type="search"],
+select,
+textarea,
+.select2-container .select2-selection {
+	border: 1px solid var(--sg-line) !important;
+	background: #fff !important;
+	box-shadow: none !important;
+}
+
+/* ---------- header ---------- */
+.ast-above-header-bar {
+	background: var(--sg-taupe) !important;
+}
+
+.ast-above-header-bar p,
+.ast-above-header-bar strong {
+	color: #fff !important;
+	font-size: 12px;
+	letter-spacing: 0.5px;
+}
+
+.ast-primary-header-bar {
+	background: var(--sg-bg) !important;
+	border-bottom: 1px solid var(--sg-line) !important;
+}
+
+.main-header-menu .menu-link {
+	font-size: 13px !important;
+	font-weight: 400 !important;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	color: var(--sg-ink) !important;
+}
+
+.main-header-menu .current-menu-item > .menu-link,
+.main-header-menu .menu-link:hover {
+	color: var(--sg-muted) !important;
+}
+
+/* ---------- home: hero ---------- */
+.elementor-element-88c3635 {
+	background: var(--sg-blush) !important;
+}
+
+.elementor-element-c2a6e40 .elementor-button {
+	background: transparent !important;
+}
+
+/* niche jaoar arrow lukano */
+.elementor-element-0b4de0b {
+	display: none !important;
+}
+
+/* ---------- home: explore box ---------- */
+.elementor-element-8b69cd4,
+.elementor-element-20e29cb {
+	width: fit-content !important;
+	max-width: none !important;
+	align-self: flex-start;
+	flex-grow: 0 !important;
+	background: #fff;
+	padding: 10px 20px;
+}
+
+.elementor-element-8b69cd4 .elementor-icon-box-title,
+.elementor-element-20e29cb .elementor-icon-box-title,
+.elementor-element-8b69cd4 .elementor-icon-box-title a,
+.elementor-element-20e29cb .elementor-icon-box-title a {
+	white-space: nowrap;
+	text-align: left;
+	font-size: 15px !important;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	color: var(--sg-ink) !important;
+}
+
+.elementor-element-8b69cd4 .elementor-icon,
+.elementor-element-20e29cb .elementor-icon {
+	color: var(--sg-ink) !important;
+	fill: var(--sg-ink) !important;
+}
+
+/* ---------- home: 20% off banner ---------- */
+.elementor-element-3b3f310 {
+	background: #fff;
+	padding: 28px 32px 24px;
+	max-width: 380px;
+}
+
+.elementor-element-3b3f310 .elementor-icon-box-title {
+	font-size: 44px !important;
+	font-weight: 200 !important;
+}
+
+/* ---------- artisans / materials ---------- */
+.elementor-element-3e89c3d {
+	padding-left: 70px !important;
+}
+
+.elementor-element-e5c262f {
+	padding-right: 70px !important;
+}
+
+.hfe-infocard-title {
+	font-size: 32px !important;
+}
+
+/* ---------- stats band: halka blush ---------- */
+.elementor-element-4fd63fc {
+	background: var(--sg-blush) !important;
+}
+
+.elementor-element-4fd63fc .elementor-icon-box-title,
+.elementor-element-4fd63fc .elementor-icon-box-title span {
+	color: var(--sg-ink) !important;
+	font-size: 44px !important;
+	font-weight: 200 !important;
+}
+
+.elementor-element-4fd63fc .elementor-icon-box-description {
+	color: var(--sg-text) !important;
+	font-size: 11px !important;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+}
+
+/* ---------- testimonial: patla border, shada ---------- */
+.elementor-element-d04cce2,
+.elementor-element-e7e8010,
+.elementor-element-8709a79,
+.elementor-element-04cc255,
+.elementor-element-0bd516d,
+.elementor-element-d3c057b {
+	background: #fff;
+	border-color: var(--sg-line) !important;
+	box-shadow: none !important;
+}
+
+.elementor-testimonial-image img {
+	border-radius: 50% !important;
+	filter: grayscale(20%);
+}
+
+/* ---------- instagram section ---------- */
+.elementor-element-f965ea6,
+.elementor-element-565924d {
+	background: var(--sg-bg) !important;
+}
+
+.elementor-element-f965ea6 .elementor-background-overlay,
+.elementor-element-f965ea6::before {
+	display: none !important;
+}
+
+.elementor-element-e09347e img {
+	width: 100%;
+	max-width: 1200px;
+	height: 420px;
+	object-fit: cover;
+}
+
+.elementor-element-b083bc3 .elementor-icon {
+	color: var(--sg-ink) !important;
+	fill: var(--sg-ink) !important;
+}
+
+/* ---------- feature box: border, shadow nai ---------- */
+.elementor-element-83fbccd {
+	background: var(--sg-bg) !important;
+}
+
+.elementor-element-83fbccd .elementor-background-overlay {
+	display: none !important;
+}
+
+.elementor-element-48e5b98,
+.elementor-element-8370021,
+.elementor-element-ec7bc5d,
+.elementor-element-2ff11f0 {
+	background: transparent !important;
+	border: 1px solid var(--sg-line) !important;
+	box-shadow: none !important;
+}
+
+.elementor-element-48e5b98 .elementor-background-overlay,
+.elementor-element-8370021 .elementor-background-overlay,
+.elementor-element-ec7bc5d .elementor-background-overlay,
+.elementor-element-2ff11f0 .elementor-background-overlay {
+	display: none !important;
+}
+
+.elementor-element-83fbccd .elementor-icon {
+	color: var(--sg-ink) !important;
+	fill: var(--sg-ink) !important;
+}
+
+.elementor-element-83fbccd .elementor-icon-box-title {
+	font-size: 16px !important;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+}
+
+/* ---------- product card: flat shada ---------- */
+.woocommerce ul.products li.product,
+.woocommerce-page ul.products li.product {
+	background: #fff;
+	padding: 16px 16px 22px !important;
+	box-shadow: none !important;
+}
+
+.woocommerce ul.products li.product img {
+	transition: transform 0.6s ease;
+}
+
+.woocommerce ul.products li.product .astra-shop-thumbnail-wrap {
+	overflow: hidden;
+}
+
+.woocommerce ul.products li.product:hover img {
+	transform: scale(1.04);
+}
+
+.woocommerce ul.products li.product .woocommerce-loop-product__title {
+	font-family: 'Jost', sans-serif !important;
+	font-size: 15px !important;
+	font-weight: 400 !important;
+	letter-spacing: 0;
+	line-height: 1.45;
+}
+
+.woocommerce ul.products li.product .price {
+	color: var(--sg-ink) !important;
+	font-size: 13px !important;
+	font-weight: 400 !important;
+}
+
+.woocommerce ul.products li.product .price del,
+.woocommerce div.product p.price del {
+	color: var(--sg-muted) !important;
+	opacity: 0.8;
+}
+
+.woocommerce div.product p.price,
+.woocommerce div.product span.price {
+	color: var(--sg-ink) !important;
+	font-weight: 300 !important;
+}
+
+/* sale badge: chhoto dhusor chaukona */
+.woocommerce span.onsale,
+.ast-onsale-card {
+	background: #BDB5AE !important;
+	color: #fff !important;
+	font-size: 10px !important;
+	font-weight: 500 !important;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	min-height: 0 !important;
+	min-width: 0 !important;
+	line-height: 1 !important;
+	padding: 5px 8px !important;
+}
+
+/* ---------- single product ---------- */
+.woocommerce div.product .woocommerce-tabs ul.tabs li a {
+	font-family: 'Jost', sans-serif;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 1.5px;
+	font-weight: 400;
+}
+
+.product_title {
+	font-size: 30px !important;
+}
+
+/* ---------- shop banner: halka blush ---------- */
+.ast-archive-entry-banner h1 {
+	font-size: 42px !important;
+	font-weight: 200 !important;
+	color: var(--sg-ink) !important;
+}
+
+/* ---------- about ---------- */
+.elementor-element-c1b2f2d {
+	padding-left: 60px !important;
+}
+
+.elementor-element-884e89a {
+	padding-right: 60px !important;
+}
+
+.elementor-element-48add78,
+.elementor-element-a543077 {
+	background: var(--sg-blush) !important;
+}
+
+.elementor-element-a543077 .elementor-heading-title,
+.elementor-element-a543077 p,
+.elementor-element-a543077 .elementor-widget-text-editor {
+	color: var(--sg-ink) !important;
+}
+
+.elementor-element-a543077 .elementor-social-icon {
+	background: var(--sg-ink) !important;
+}
+
+/* ---------- contact ---------- */
+.elementor-element-f51f648 {
+	border: 1px solid var(--sg-line);
+	box-shadow: none !important;
+}
+
+.elementor-element-2fc8d7c .elementor-icon {
+	color: var(--sg-ink) !important;
+	fill: var(--sg-ink) !important;
+}
+
+.elementor-element-96843e4 iframe {
+	filter: grayscale(100%);
+}
+
+.elementor-element-984a078 {
+	padding-left: 20px;
+	padding-right: 20px;
+}
+
+/* ---------- footer: halka ---------- */
+.site-footer,
+.site-footer .site-primary-footer-wrap,
+.site-footer .site-below-footer-wrap {
+	background: var(--sg-blush) !important;
+}
+
+.site-footer,
+.site-footer p,
+.site-footer a,
+.site-footer .has-ast-global-color-5-color,
+.site-footer .ast-footer-copyright,
+.site-footer .ast-footer-html-1 span {
+	color: var(--sg-text) !important;
+}
+
+.site-footer h5,
+.site-footer .wp-block-heading {
+	color: var(--sg-ink) !important;
+	font-family: 'Jost', sans-serif !important;
+	font-size: 13px !important;
+	font-weight: 500 !important;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+}
+
+.site-footer a:hover {
+	color: var(--sg-ink) !important;
+	text-decoration: underline;
+}
+
+.site-below-footer-wrap {
+	border-top: 1px solid #DCCFC6 !important;
+}
+
+.site-footer .ast-builder-social-element svg {
+	fill: var(--sg-ink) !important;
+}
+
+/* ---------- modern cart ---------- */
+body {
+	--moderncart-primary-color: #1A1A1A;
+	--moderncart-primary-color-light: #F1E6DF;
+	--moderncart-floating-icon-bg-color: #1A1A1A;
+	--moderncart-floating-icon-color: #FFFFFF;
+	--moderncart-floating-count-bg-color: #A89D95;
+	--moderncart-floating-count-text-color: #FFFFFF;
+	--moderncart-highlight-color: #1A1A1A;
+	--moderncart-header-background-color: #FAFAF8;
+	--moderncart-header-font-color: #1A1A1A;
+	--moderncart-button-font-color: #FFFFFF;
+}
+
+#moderncart-floating-cart .moderncart-floating-cart-button {
+	background: #1A1A1A !important;
+	color: #fff !important;
+	box-shadow: none !important;
+}
+
+#moderncart-floating-cart .moderncart-floating-cart-count {
+	background: #A89D95 !important;
+	color: #fff !important;
+}
+
+/* ---------- mobile ---------- */
+@media (max-width: 767px) {
+	.elementor-element-9b61427 .elementor-heading-title {
+		font-size: 34px !important;
+	}
+
+	.elementor-element-10c9e37 .elementor-heading-title {
+		font-size: 26px !important;
+	}
+
+	.elementor-element-3e89c3d,
+	.elementor-element-c1b2f2d {
+		padding-left: 0 !important;
+		padding-top: 24px !important;
+	}
+
+	.elementor-element-e5c262f,
+	.elementor-element-884e89a {
+		padding-right: 0 !important;
+	}
+
+	.elementor-element-e09347e img {
+		height: 260px;
+	}
+
+	.elementor-element-3b3f310 {
+		width: 100% !important;
+		max-width: 100% !important;
+		padding: 22px;
+	}
+
+	.elementor-element-3b3f310 .elementor-icon-box-title {
+		font-size: 34px !important;
+	}
+
+	.elementor-element-8b69cd4 .elementor-icon-box-wrapper,
+	.elementor-element-20e29cb .elementor-icon-box-wrapper {
+		display: flex !important;
+		flex-direction: row-reverse !important;
+		align-items: center;
+	}
+
+	.elementor-element-8b69cd4 .elementor-icon-box-icon,
+	.elementor-element-20e29cb .elementor-icon-box-icon {
+		margin: 0 0 0 10px !important;
+	}
+
+	.ast-above-header-bar p {
+		font-size: 10.5px;
+		line-height: 1.5;
+	}
+
+	.ast-archive-entry-banner h1 {
+		font-size: 30px !important;
+	}
+}
+
+/* testimonial er nam: shob ek rokom, patla */
+.elementor-testimonial-name {
+	font-size: 15px !important;
+	font-weight: 500 !important;
+	color: var(--sg-ink) !important;
+}
+
+.elementor-testimonial-job {
+	font-size: 12px !important;
+	font-weight: 300 !important;
+	color: var(--sg-muted) !important;
+}
+
+/* product page: add to cart kalo bhora (main kaj er button) */
+.woocommerce div.product form.cart .single_add_to_cart_button,
+.woocommerce div.product form.cart button.button {
+	background: #1A1A1A !important;
+	color: #fff !important;
+	border-color: #1A1A1A !important;
+}
+
+.woocommerce div.product form.cart .single_add_to_cart_button:hover {
+	background: #55504C !important;
+	border-color: #55504C !important;
+}
+
+.woocommerce div.product p.price .woocommerce-Price-amount,
+.woocommerce div.product span.price .woocommerce-Price-amount {
+	font-weight: 300 !important;
+}

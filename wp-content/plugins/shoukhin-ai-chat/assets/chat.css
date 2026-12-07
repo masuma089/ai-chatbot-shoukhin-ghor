@@ -1,0 +1,427 @@
+/* Shoukhin AI Chat - "Mati" */
+/* minimal style: shada, kalo lekha, patla border, kono gol kona ba chaya nai */
+
+.sgc-launcher,
+.sgc-box,
+.sgc-nudge {
+	font-family: 'Jost', sans-serif;
+	box-sizing: border-box;
+}
+
+.sgc-box *,
+.sgc-box *::before,
+.sgc-box *::after {
+	box-sizing: border-box;
+	border-radius: 0;
+}
+
+/* ---------- niche dane button (cart button er upore) ---------- */
+.sgc-launcher {
+	position: fixed;
+	right: 24px;
+	bottom: 100px;
+	z-index: 99998;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 13px 20px !important;
+	border: 1px solid #1A1A1A;
+	border-radius: 0;
+	background: #1A1A1A;
+	color: #fff;
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 1.5px;
+	text-transform: uppercase;
+	cursor: pointer;
+	transition: background 0.2s, color 0.2s;
+}
+
+.sgc-launcher svg {
+	width: 20px;
+	height: 20px;
+}
+
+.sgc-launcher:hover,
+.sgc-launcher:focus {
+	background: #fff;
+	color: #1A1A1A;
+}
+
+/* ---------- product page er chhoto message ---------- */
+.sgc-nudge {
+	position: fixed;
+	right: 24px;
+	bottom: 160px;
+	z-index: 99998;
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	max-width: 280px;
+	padding: 14px 16px;
+	background: #fff;
+	border: 1px solid #1A1A1A;
+	font-size: 14px;
+	font-weight: 300;
+	line-height: 1.5;
+	color: #1A1A1A;
+	cursor: pointer;
+	animation: sgcUp 0.4s ease;
+}
+
+.sgc-nudge-close {
+	border: 0;
+	background: none;
+	padding: 0 2px !important;
+	font-size: 20px;
+	line-height: 1;
+	color: #8C8580;
+	cursor: pointer;
+}
+
+/* ---------- chat box ---------- */
+.sgc-box {
+	position: fixed;
+	right: 24px;
+	bottom: 24px;
+	z-index: 99999;
+	display: flex;
+	flex-direction: column;
+	width: 390px;
+	height: 600px;
+	max-height: calc(100vh - 48px);
+	background: #FAFAF8;
+	border: 1px solid #1A1A1A;
+	animation: sgcUp 0.3s ease;
+}
+
+.sgc-head {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 16px 14px 16px 18px;
+	background: #fff;
+	border-bottom: 1px solid #E6E1DC;
+	color: #1A1A1A;
+}
+
+.sgc-avatar {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	background: #1A1A1A;
+	color: #fff;
+	font-family: 'Lexend Exa', sans-serif;
+	font-weight: 300;
+	font-size: 17px;
+}
+
+.sgc-head-text {
+	flex: 1;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	line-height: 1.35;
+}
+
+.sgc-head-text strong {
+	font-family: 'Lexend Exa', sans-serif;
+	font-size: 15px;
+	font-weight: 400;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: #1A1A1A;
+}
+
+.sgc-head-text span {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	font-size: 12px;
+	font-weight: 300;
+	color: #8C8580;
+}
+
+/* theme er button style (padding) jate chhoto button ke boro na kore */
+.sgc-icon-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 32px;
+	width: 32px;
+	min-width: 0;
+	height: 32px;
+	padding: 0 !important;
+	border: 0;
+	background: none;
+	color: #1A1A1A;
+	font-size: 18px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.sgc-icon-btn:hover {
+	background: #F1E6DF;
+	color: #1A1A1A;
+}
+
+/* ---------- message ---------- */
+.sgc-messages {
+	flex: 1;
+	overflow-y: auto;
+	padding: 18px 16px;
+	background: #FAFAF8;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.sgc-msg {
+	max-width: 86%;
+	padding: 11px 14px;
+	font-size: 14px;
+	font-weight: 300;
+	line-height: 1.6;
+	word-wrap: break-word;
+}
+
+.sgc-bot {
+	align-self: flex-start;
+	background: #fff;
+	color: #1A1A1A;
+	border: 1px solid #E6E1DC;
+}
+
+.sgc-user {
+	align-self: flex-end;
+	background: #1A1A1A;
+	color: #fff;
+}
+
+.sgc-msg strong {
+	color: inherit;
+	font-weight: 500;
+}
+
+.sgc-msg a {
+	color: inherit;
+	text-decoration: underline;
+	word-break: break-all;
+}
+
+/* typing... tin ta dot */
+.sgc-typing {
+	display: flex;
+	gap: 5px;
+	padding: 15px 16px;
+}
+
+.sgc-typing span {
+	width: 6px;
+	height: 6px;
+	background: #1A1A1A;
+	animation: sgcDot 1s infinite;
+}
+
+.sgc-typing span:nth-child(2) {
+	animation-delay: 0.15s;
+}
+
+.sgc-typing span:nth-child(3) {
+	animation-delay: 0.3s;
+}
+
+/* ---------- product card ---------- */
+.sgc-cards {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	max-width: 92%;
+}
+
+.sgc-card {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 8px;
+	background: #fff;
+	border: 1px solid #E6E1DC;
+}
+
+.sgc-card img {
+	display: block;
+	width: 76px;
+	height: 90px;
+	object-fit: cover;
+}
+
+.sgc-card-body {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding-right: 6px;
+	font-size: 13px;
+}
+
+.sgc-card-name {
+	color: #1A1A1A;
+	font-size: 14px;
+	font-weight: 400;
+	text-decoration: none;
+	line-height: 1.35;
+}
+
+.sgc-card-name:hover {
+	text-decoration: underline;
+}
+
+.sgc-card-price {
+	color: #1A1A1A;
+	font-weight: 400;
+}
+
+.sgc-card-price del {
+	color: #8C8580;
+	margin-right: 4px;
+}
+
+.sgc-card-btn {
+	align-self: flex-start;
+	margin-top: 6px;
+	padding: 2px 0;
+	border-bottom: 1px solid #1A1A1A;
+	color: #1A1A1A !important;
+	font-size: 11px;
+	font-weight: 500;
+	letter-spacing: 1.5px;
+	text-transform: uppercase;
+	text-decoration: none;
+}
+
+.sgc-card-btn:hover {
+	color: #8C8580 !important;
+	border-color: #8C8580;
+}
+
+.sgc-card-out {
+	color: #A0442A;
+	font-size: 12px;
+}
+
+/* ---------- quick reply chip ---------- */
+.sgc-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	padding: 10px 16px 12px;
+	background: #FAFAF8;
+}
+
+.sgc-chips button {
+	padding: 7px 12px !important;
+	border: 1px solid #1A1A1A;
+	background: transparent;
+	color: #1A1A1A;
+	font-size: 12px;
+	font-weight: 400;
+	cursor: pointer;
+	transition: background 0.2s, color 0.2s;
+}
+
+.sgc-chips button:hover {
+	background: #1A1A1A;
+	color: #fff;
+}
+
+/* ---------- input ---------- */
+.sgc-form {
+	display: flex;
+	margin: 0;
+	background: #fff;
+	border-top: 1px solid #1A1A1A;
+}
+
+.sgc-form input[type="text"] {
+	flex: 1;
+	min-width: 0;
+	padding: 15px 16px;
+	border: 0 !important;
+	font-size: 14px;
+	font-weight: 300;
+	outline: none;
+	background: #fff;
+}
+
+.sgc-form button {
+	padding: 0 22px !important;
+	border: 0;
+	background: #1A1A1A;
+	color: #fff;
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 1.5px;
+	text-transform: uppercase;
+	cursor: pointer;
+}
+
+.sgc-form button:hover {
+	background: #55504C;
+}
+
+.sgc-form button:disabled {
+	opacity: 0.5;
+	cursor: wait;
+}
+
+.sgc-foot {
+	padding: 6px 16px 8px;
+	font-size: 11px;
+	color: #8C8580;
+	text-align: center;
+	background: #fff;
+}
+
+/* ---------- animation ---------- */
+@keyframes sgcUp {
+	from { opacity: 0; transform: translateY(12px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes sgcDot {
+	0%, 100% { opacity: 0.25; }
+	50% { opacity: 1; }
+}
+
+/* ---------- mobile ---------- */
+@media (max-width: 600px) {
+	.sgc-launcher {
+		right: 16px;
+		bottom: 90px;
+		padding: 12px !important;
+	}
+
+	.sgc-launcher-text {
+		display: none;
+	}
+
+	.sgc-nudge {
+		right: 16px;
+		bottom: 150px;
+		max-width: calc(100vw - 32px);
+	}
+
+	/* mobile e puro screen jure (charpash theke atkano) */
+	.sgc-box {
+		top: 0;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		width: auto;
+		height: auto;
+		max-height: none;
+		border: 0;
+	}
+}
