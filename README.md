@@ -32,22 +32,18 @@ WordPress 7.1.5, on a local XAMPP server, now hosted at https://shop.masumaflow.
 
 ## What is in this repo
 
-- `wp-content/uploads/`: images and logos used on the site (Unsplash photos), plus locally hosted fonts
-- `wp-content/astra-local-fonts/`: Google Fonts downloaded by Astra so nothing loads from a CDN
-- `wp-content/plugins/shoukhin-ai-chat`: my own code
-- `wp-content/mu-plugins`: my own code
-- `wp-content/shoukhin-minimal-style.css`: my own code
-- `database/content.sql`: pages, Elementor layouts, menus, products and settings. It has **no** user accounts, passwords, API keys, orders, logs or form entries.
+The **complete WordPress site**: WordPress core, the theme, every plugin, all uploaded images and locally hosted fonts, and my own code (`wp-content/plugins/shoukhin-ai-chat/`, `wp-content/mu-plugins/`), plus `database/full-site.sql`.
 
-WordPress core and the third-party theme and plugins listed above are not included. Install them from wordpress.org (Pro Elements from its GitHub releases).
+For privacy, the database export has **no** admin password hash, login sessions, security keys, chatbot log, payment settings, orders or form submissions. `wp-config.php` is not included either (it holds database settings and secret keys); use the `wp-config-sample.php` that comes with WordPress.
 
-## Restore locally
+## Run it locally (XAMPP)
 
-1. Install WordPress and create an admin user.
-2. Install and activate the theme and plugins listed above.
-3. Copy this repo's `wp-content` folder over the site's `wp-content`.
-4. Import `database/content.sql` with phpMyAdmin or `mysql`.
-5. Run `wp search-replace 'http://localhost/7-AI-Chatbot' 'http://YOUR-SITE' --all-tables`, then `wp elementor flush-css`.
+1. Clone this repo into `C:\xampp\htdocs\7-AI-Chatbot`.
+2. Create a MySQL database in phpMyAdmin and import `database/full-site.sql`.
+3. Copy `wp-config-sample.php` to `wp-config.php` and fill in the database name, user and password. Add fresh keys from https://api.wordpress.org/secret-key/1.1/salt/
+4. If you use a different folder or domain, run `wp search-replace 'http://localhost/7-AI-Chatbot' 'http://YOUR-SITE' --all-tables`.
+5. Set an admin password: `wp user update admin --user_pass=NEW-PASSWORD`.
+6. Go to Settings > Permalinks and click Save, then open the site.
 
 ## Screenshots
 
